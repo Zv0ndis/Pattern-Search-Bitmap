@@ -1,9 +1,17 @@
-# Introduction to Programming (IZP) - Project 2
+# Bitmap Pattern Search Utility (IZP)
 
-figsearch - A utility to search for shapes/figures within text files.
+## Overview
+A C utility designed to identify geometric shapes (lines, squares) within bitmap-like text representations. Implements algorithms for shape detection and coordinate reporting from raw data files.
 
-## Course
-FIT VUT in Brno
+## Key Features
+- Implementation of core algorithms and data structures.
+- Academic project focused on efficiency and code quality.
+- Robust error handling and memory management.
+
+## Course Information
+- **Institution:** Faculty of Information Technology, Brno University of Technology (FIT VUT)
+- **Course:** IZP
 
 ## Author
-Tomáš Zvoníček (xzvonit00)
+- **Name:** Tomáš Zvoníček
+- **Login:** xzvonit00
